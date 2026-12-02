@@ -1485,8 +1485,8 @@
 
   { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/35/f5/f0/35f5f01a85b1ed4df76b83d78a27a113_720w.mp4", "categories": "LIVE", "premium": true },
   { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/720p/33/a8/94/33a8944019ff97898eea44a492d35cfc.mp4", "categories": "LIVE", "premium": true },
-  { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/ce/ab/04/ceab0402ded9e92fb4d6df6c72fa044d_720w.mp4", "categories": "LIVE", "premium": false },
-  { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/95/cc/70/95cc70e069b0ec84cf774c688356b60c_720w.mp4", "categories": "LIVE", "premium": false }
+  { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/ce/ab/04/ceab0402ded9e92fb4d6df6c72fa044d_720w.mp4", "categories": "LIVE", "premium": true },
+  { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/95/cc/70/95cc70e069b0ec84cf774c688356b60c_720w.mp4", "categories": "LIVE", "premium": true },
   { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/29/86/8c/29868c679644beb98856a6d89690cf00_720w.mp4", "categories": "LIVE", "premium": true },
   { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/c5/9c/1e/c59c1ec1e25dbc10c856c133ba28f25e_720w.mp4", "categories": "LIVE", "premium": true },
   { "name": "LIVE", "url": "https://v1.pinimg.com/videos/iht/expMp4/d1/96/14/d19614d3f0ea5ee22750544d516e51b3_720w.mp4", "categories": "LIVE", "premium": true },
