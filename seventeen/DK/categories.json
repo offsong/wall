@@ -12,5 +12,12 @@
     "preview1": "https://i.pinimg.com/originals/da/cf/63/dacf6374b2d4795548369672aa3570d8.gif",
     "preview2": "https://i.pinimg.com/originals/44/74/f4/4474f419d3e8498e8eb9e7d0d1150ce4.gif",
     "preview3": "https://i.pinimg.com/originals/40/9f/78/409f78cf109279fdc61c5bb28f3fa121.gif"
-  }
+  },
+  {
+    "name": "icon",
+    "name_kor": "아이콘",
+    "preview1": "https://i.pinimg.com/736x/20/08/d0/2008d026b3dd6d48d402d67302413d0b.jpg",
+    "preview2": "https://i.pinimg.com/1200x/f5/8e/d6/f58ed6f670c0e18ad73cf29b68fa515c.jpg",
+    "preview3": "https://i.pinimg.com/736x/0b/63/8b/0b638b98926dd31e96e7da50e9c901d5.jpg"
+  },
 ]
