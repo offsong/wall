@@ -6,5 +6,12 @@
 		"preview1": "https://i.pinimg.com/474x/ac/b3/b3/acb3b3220a78986daec24c255247625f.jpg",
 		"preview2": "https://i.pinimg.com/474x/d7/64/4c/d7644cc3548f0fce2bbded9539642c95.jpg",
 		"preview3": "https://i.pinimg.com/474x/76/0b/93/760b93b63a7e578bc206d8ff3e9d312d.jpg"
+	},
+	{
+		"name": "icon",
+		"name_kor": "아이콘",
+		"preview1": "https://i.pinimg.com/474x/ca/a4/d5/caa4d5813c7f4b47da1e9e3ae96df02c.jpg",
+		"preview2": "https://i.pinimg.com/474x/bd/ea/6a/bdea6a6bfccc8cb7e3ff6c5ba343afbc.jpg",
+		"preview3": "https://i.pinimg.com/474x/03/a1/5c/03a15cd67d14f110bc3f798723172d5a.jpg"
 	}
 ]
