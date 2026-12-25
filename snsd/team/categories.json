@@ -1,4 +1,11 @@
 [
+    {
+       "name": "SNSD",
+       "name_kor": "소녀시대",
+       "preview1": "https://i.pinimg.com/474x/b4/f5/1c/b4f51c9ffb58d635227ad23eadcb2ea3.jpg",
+       "preview2": "https://i.pinimg.com/474x/4c/61/79/4c6179e90a99f9e19e5f35896ae50198.jpg",
+       "preview3": "https://i.pinimg.com/474x/e5/d0/a6/e5d0a6a717ad149f30c40383d5526740.jpg"
+     },
   {
     "name": "gif",
     "name_kor": "gif",
@@ -6,6 +13,13 @@
     "preview2": "https://i.pinimg.com/originals/23/3e/42/233e424b6f2ade571309335e0677dff9.gif",
     "preview3": "https://i.pinimg.com/originals/5e/67/c0/5e67c08dca611e14f6b93eb3ee555d36.gif"
   },
+  {
+     "name": "icon",
+     "name_kor": "아이콘",
+     "preview1": "https://i.pinimg.com/474x/e1/24/91/e1249138bf8dbec5961016dca7a1d44b.jpg",
+     "preview2": "https://i.pinimg.com/474x/d6/22/9e/d6229e45adfac5ffd1802fb3cb86f3a6.jpg",
+     "preview3": "https://i.pinimg.com/474x/6e/fe/7c/6efe7c572bc2bed3ce7317edc4438951.jpg"
+   },
     {
        "name": "TAEYEON",
        "name_kor": "태연",
